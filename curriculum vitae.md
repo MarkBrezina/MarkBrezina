@@ -308,7 +308,16 @@ GPA: approximately 8.5/12.
 
 ## Projects *
 
-### Featured: Concursus - Done
+
+### Tomorrow Markets
+This project was made in order to work over experiments in limit order book engine development and trader behavior.
+It is a nice addition that it works out as a complete simulation of the markets and can be used as a game for aspiring quants to utilise for practice and understanding.
+
+https://tomorrowmarkets.github.io/
+https://github.com/TomorrowMarkets/tomorrowmarkets.github.io
+
+
+### Concursus
 **2023 – Present** · [Repository](https://github.com/MarkBrezina/Concursus) · *Python (NumPy, SciPy, pandas, matplotlib); installable package `stochastics` v0.5*
 
 A simulation library built on one idea: stochastic processes, population dynamics, finance and physics are all simulation problems, so they belong in one package with shared conventions. I designed the architecture, API, models and validation approach; large parts of the code were written with AI assistance, as the repository states. The package grew out of three earlier pieces of my own work (a 2023 stochastic-process class, galaxy-rotation and particle-swarm simulations, and an insurance model), kept in `legacy/`.
@@ -327,18 +336,6 @@ A simulation library built on one idea: stochastic processes, population dynamic
   - a "policy lab" in which the interaction laws themselves are designed and checked against Coulomb and Newtonian gravity as reference cases.
 - **Quality:** around 175 unit tests across the subpackages, and eight showcase notebooks.
 
-### TMRW — personal trading and analytics library
-**2019 – Present** · [Repository](https://github.com/MarkBrezina/TMRW)
-
-The research library behind Tomorrow Capital Research:
-- data extraction from Yahoo Finance, Binance, Bloomberg, MSCI and Sustainalytics;
-- technical and statistical indicators, Markov up/down tables and trend detection;
-- portfolio metrics (VaR, CVaR, drawdown, annualised return);
-- backtesting with configurable signals (mean reversion, trend following, pairs trading);
-- Monte Carlo and scenario stress testing.
-
-<!-- The "13% short-term return on real-time deployment" claim stays out. Add it back only with period, capital base, costs and whether gross or net. -->
-
 ### WunderConnectome — limit-order-book sequence prediction - Done
 **2026** · [Repository](https://github.com/MarkBrezina/WunderConnectome)
 Entry for the Wunder Fund Alpha Connectome competition: a GRU network trained on roughly 10,000 order-book sequences to predict two short-horizon targets. Finished in the top 20% of 5,700 active teams.
@@ -346,14 +343,11 @@ Entry for the Wunder Fund Alpha Connectome competition: a GRU network trained on
 I had many great ideas while working and reflecting on this challenge, but none of them lead to anything conclusive. THis was my own fault, as I have not properly taken the time to understand how AI trading works.*
 
 
-### Ctrl+Alt+DefeatTheMarket — IMC Prosperity unofficial guide
-**2025 – Present** · [Repository](https://github.com/MarkBrezina/Ctrl-Alt-DefeatTheMarket) · *Python, pandas, NumPy, SciPy, networkx, matplotlib, plotly*
+## TomorrowLibrary
+I am working on wrapping a range of my knowledgebases, notes, research and hypothesis tests into one website.
+I am also adding the guide for IMC prosperity into it. But this is mostly a wrap-up and writing, nothing genuinely active happening.
 
-Research and trading framework for high-frequency market microstructure and systematic strategy design, built around the IMC Prosperity competition.
-- **Microstructure:** order-book features (imbalance, order flow, VWAP, microprice, liquidity-weighted fair value); decomposition of price moves into order-flow, drift and mean-reversion components.
-- **Strategies:** market-making, mean-reversion and drift-aware strategies under inventory and spread constraints; hybrid execution combining passive quoting with aggressive taking on mispricing; multi-signal blending to adjust quotes and inventory targets.
-- **Testing:** tick-level backtester; robustness checks (detrending, z-scores, rolling regression forecasts); scenario tests across volatility, spread and liquidity regimes.
-- **Execution and risk:** inventory-aware quoting with dynamic skew; trade classification, order placement and fill simulation.
+https://tomorrowlibrary.github.io/
 
 ### Algorithmic trading research
 **2022 – Present** · [Repository](https://github.com/MarkBrezina/WTech)
@@ -364,12 +358,17 @@ Development and evaluation of trading algorithms — mean reversion, momentum an
 
 Curated study material in finance and mathematics — concept overviews, worked problems and references — intended to grow into a book and feeding the Tomorrow Library site.
 
-<!-- Not yet listed:
-- Market-States-Regimes, Foundational-Quantitative-Research, QPM, KB, BasicIT, Personal — add once each has a README that says what it shows.
-- CONTROL (AI for trading) — still empty; leave off until there's code.
-- GoldenDice and Galaksim are now superseded by Concursus (legacy/). Consider archiving GoldenDice or pointing its README at Concursus.
-- ETL package (Yahoo, Alpha Vantage, Binance, Jupiter) — link pending.
-- Event-study code — link pending. -->
+### Ctrl+Alt+DefeatTheMarket — IMC Prosperity unofficial guide
+**2025 – Present** · [Repository](https://github.com/MarkBrezina/Ctrl-Alt-DefeatTheMarket) · *Python, pandas, NumPy, SciPy, networkx, matplotlib, plotly*
+
+Research and trading framework for high-frequency market microstructure and systematic strategy design, built around the IMC Prosperity competition.
+- **Microstructure:** order-book features (imbalance, order flow, VWAP, microprice, liquidity-weighted fair value); decomposition of price moves into order-flow, drift and mean-reversion components.
+- **Strategies:** market-making, mean-reversion and drift-aware strategies under inventory and spread constraints; hybrid execution combining passive quoting with aggressive taking on mispricing; multi-signal blending to adjust quotes and inventory targets.
+- **Testing:** tick-level backtester; robustness checks (detrending, z-scores, rolling regression forecasts); scenario tests across volatility, spread and liquidity regimes.
+- **Execution and risk:** inventory-aware quoting with dynamic skew; trade classification, order placement and fill simulation.
+
+**Note:** working on a second version for the IMC prosperity 5.
+
 
 ---
 
@@ -379,14 +378,13 @@ Curated study material in finance and mathematics — concept overviews, worked 
 
 - **IMC Prosperity 3** algorithmic trading challenge — rank 107 of 12,000+ teams (top 1%)
 - **IMC Prosperity 4** algorithmic trading challenge — rank 741 of 6,500 active teams (top 11.4%; 22,000 registered)
-- **Wunder Fund Alpha Connectome** (2026) — rank 920 of 5,700 active teams (top 20%)
+- **Wunder Fund Alpha Connectome** (2026) — rank 830 of 6,000 active teams (top X%)
 - **Børsen stock-picking challenge** — top 10% in three separate years: rank 2,800 of 36,000+ (2023); rank 468 of ~47,000 (2024, top 1%); rank 1,809 of ~28,500 (2026, top 6.3%)
 - **Design for Change** awardee (2010) — international competition for innovative solutions to everyday problems
 - **MENSA** member since 2018 (assessed IQ ≥ 158)
 - LinkedIn skill assessments passed: R, Python, VBA, Excel, MATLAB
 - **Games:** StarCraft II (mid Masters league), Teamfight Tactics (Gold), active chess player
 - **Steam marketplace trading:** grew €100 to ~€300 over three years trading Counter-Strike cases
-- Strength training and fitness
 
 <!-- MENSA membership no. 2018170. The IQ figure and the games line are fine in this master record; leave them off most employer CVs (games can stay for trading firms that like StarCraft/chess).
 Chess rating left out on purpose — 330 reads as a beginner rating; say "active chess player" unless you have a stronger figure. -->
